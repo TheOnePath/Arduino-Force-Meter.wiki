@@ -74,7 +74,7 @@ Some important variables are as followed:
 </div>
 <div>
 <ul>
-<code><h4>function optionmenu_onchange&nbsp;&nbsp;&nbsp;&nbsp;parameters | self, event&nbsp;&nbsp;&nbsp;&nbsp;belongs to | PortsMenu</h4></code>
+<code><h4>function optionmenu_onchange()&nbsp;&nbsp;&nbsp;&nbsp;parameters | self, event&nbsp;&nbsp;&nbsp;&nbsp;belongs to | PortsMenu</h4></code>
 <ul>This function is responsible for listening and responding to when the user selects a item from the <code>Tkinter OptionMenu()</code>. Then global variable <code>conn.port</code> is updated to the newly selected <code>COM</code> port and if the connection is not lost, determined via global variable <code>conn.connection_lost</code>, the global function <code>conn.connect<code> is called to re-establish a new connect under the newly redefined variables. If a connection is unsuccessful, this process should occur again and user should selected a different <code>COM</code> port.
 </ul></ul>
 </div>
