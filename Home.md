@@ -4,8 +4,8 @@
 
 This module provides a Real-Time serial data stream, read-only, from an Arduino that's connected via <code>COM</code>s port.<br>
 
-<b>NOTE:</b><i>This module is in beta stages and redevelopment will be necessary for improved efficiency later on.</i><br>
-<b>CREDIT:</b><i>created by Ethan Smith-Coss</i>
+<b>NOTE: </b><i>This module is in full release of development and will recieve development when needed in the future.</i><br>
+<b>CREDIT: </b><i>Created by Ethan Smith-Coss</i>
 
 <p>The baurate of the Arduino must be set at 9600 and if the <code>COM</code>s port stored does not match the Arduino then
 this module will reconnect to the correct port and store the new <code>COM</code> port. If the connection to Arduino is
@@ -13,7 +13,7 @@ lost then the script will try and reconnect to the Arduino on the same port ever
 unsuccessful then a new port is searched for, becoming the new <code>COM</code>s port and stored, however if the Arduino
 is found on the same port and baurate then the connection is re-established and the program starts over again.</p>
 
-<hr />
+<hr/>
 
 <p>Some important classes and methods of this module.<p>
 <div>
